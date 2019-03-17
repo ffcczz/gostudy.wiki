@@ -1,2 +1,2 @@
-Create new page
-Create new page2
+[Create new page]()         
+[Create new page2]()
